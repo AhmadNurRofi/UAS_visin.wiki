@@ -63,7 +63,7 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ![visin-gcharts_9](https://user-images.githubusercontent.com/62318730/79584451-9cda0500-80f8-11ea-996b-c5c8cd32fd0c.png)
 
 ### **Menyiapkan Data dalam File JSON**
-* Mengunduh data json dari [repository github](https://github.com/faridsurya/dataset) dan meletakan file tersebut pada project CI visin-gcharts/assets
+* Mengedit data json dari [repository github](https://github.com/faridsurya/dataset) dan meletakan file tersebut pada project CI visin-gcharts/assets
 
 ### **Membaca File JSON**
 
@@ -82,6 +82,10 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 2. Update file visin.php pada folder view
 ![visin-gcharts_14](https://user-images.githubusercontent.com/62318730/79868655-6824c100-840a-11ea-80a1-85ceacadbcfd.png)
+
+3. Mengedit ini file json yang telah terstruktur dengan data Bencana Alam Jateng 2018
+![UASjson](https://user-images.githubusercontent.com/62318730/88177874-b6d53780-cc53-11ea-85c8-615ebf216009.png)
+
 
 ### **Visualisasi**
 
