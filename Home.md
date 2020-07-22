@@ -74,6 +74,7 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 2. Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
 ![visin-gcharts_12](https://user-images.githubusercontent.com/62318730/79868044-876f1e80-8409-11ea-8117-f68b9ade9186.png)
 
+
 ### **Menentukan Layout Visualisasi**
 
 1. Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. Studi kasus ini menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi. Kita akan menentukan 5 grafik tersebut dalam layout berikut
