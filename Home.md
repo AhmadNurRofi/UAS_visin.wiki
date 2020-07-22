@@ -84,56 +84,29 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 ![visin-gcharts_13](https://user-images.githubusercontent.com/62318730/79868586-4e837980-840a-11ea-921f-45aeb1be5781.png)
 
-2. Update file visin.php pada folder view
-![visin-gcharts_14](https://user-images.githubusercontent.com/62318730/79868655-6824c100-840a-11ea-80a1-85ceacadbcfd.png)
+### **Visualisasi code pada Controllers**
+1. Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan Google Charts. Membuat fungsi pada file controllers/Visin.php seperti berikut:
+![UAS_region index](https://user-images.githubusercontent.com/62318730/88180727-0453a380-cc58-11ea-8e40-b3ccaf737dcf.png)
 
+2. Membuat _function bancana_ pada file controllers/Visin.php seperti berikut:
+![UAS_bencana](https://user-images.githubusercontent.com/62318730/88180924-47157b80-cc58-11ea-806f-ea12c3649642.png)
 
-### **Visualisasi**
+3. Membuat _function terdampak_ pada file controllers/Visin.php seperti berikut:
+![UAS_terdampak](https://user-images.githubusercontent.com/62318730/88180993-61e7f000-cc58-11ea-9a1a-e7bd2940f899.png)
 
-1. Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan Google Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
-![visin-gcharts_15](https://user-images.githubusercontent.com/62318730/79868894-cd78b200-840a-11ea-8fe9-a81c01f2b0ef.png)
+### **Visualisasi Pada Views**
 
-2. Selanjutnya update kode Javascript yang ada pada file view/visin.php menjadi seperti berikut ini:
-![visin-gcharts_16](https://user-images.githubusercontent.com/62318730/80366400-68620800-88b3-11ea-88f1-d1f23da674d3.png)
+1. setelah function pada Controllers selesai, selanjutnya membuat bagian views untuk Mengambil API visualisasi dan menggambar grafik pada file views/Visin.php seperti berikut:
+![UASapi](https://user-images.githubusercontent.com/62318730/88180325-6233bb80-cc57-11ea-86c5-835d73cb3f5d.png)
 
-3. Jalankan browser maka akan terlihat tampilan seperti berikut:
-![visin-gcharts_17](https://user-images.githubusercontent.com/62318730/80366818-1b326600-88b4-11ea-9dfb-c317e8ef6988.png)
+2. Masih di bagian viws, membuat fungsi untuk Menentukan data yang akan ditampilkan dan pengaturan chart dengan membuat code pada file views/Visin.php seperti berikut:
+![UASformat google chart dari sumber data array javascript](https://user-images.githubusercontent.com/62318730/88181443-0b2ee600-cc59-11ea-88e8-c61a21255118.png)
 
-### **Data Penjualan Berdasarkan Sales**
+3. Selanjutnya membuat bagian body dengan tamplate Uikit untuk menampilkan chart tadi dengan membuat code pada file views/Visin.php seperti berikut:
+![UASBody](https://user-images.githubusercontent.com/62318730/88181581-48937380-cc59-11ea-9265-e5578e29062a.png)
 
-1. Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
-![visin-gcharts_18](https://user-images.githubusercontent.com/62318730/80366935-5765c680-88b4-11ea-8652-974f8fccd3bc.png)
-   kemudian edit bagian function index
-![visin-gcharts_19](https://user-images.githubusercontent.com/62318730/80367167-cf33f100-88b4-11ea-9c27-b864ae3a5eb3.png)
+### **Visualisasi Web local**
 
-2. Update juga file view/visin.php menjadi seperti kode berikut:
-![visin-gcharts_20](https://user-images.githubusercontent.com/62318730/80367468-5e410900-88b5-11ea-8d89-9a02cd79e1fe.png)
+setelah perancangan code di Codeigniter v3 selesai, selanjutnya tinggal mengecek di web local dengan mengetikkan **localhost/visin-gcharts** pada browser, maka data yang telah di sesuaikan tadi menjadi tersusun sesuai struktur Google Charts.
 
-3. Hasilnya akan seperti dibawah ini
-![visin-gcharts_21](https://user-images.githubusercontent.com/62318730/80367615-9f391d80-88b5-11ea-934b-4ddb9cc6acdb.png)
-
-### **Data Penjualan Berdasarkan Produk**
-
-1. Update file controllers/Visin.php
-![visin-gcharts_22](https://user-images.githubusercontent.com/62318730/80367754-d4de0680-88b5-11ea-8885-3cb2312d509b.png)
-kemudian edit bagian function index
-![visin-gcharts_23](https://user-images.githubusercontent.com/62318730/80367898-0f47a380-88b6-11ea-9908-68b66740e7f7.png)
-
-2. Update file views/visin.php
-![visin-gcharts_24](https://user-images.githubusercontent.com/62318730/80368024-43bb5f80-88b6-11ea-8f32-ba86e29c193d.png)
-
-3. Maka hasilnya akan seperti gambar dibawah ini
-![visin-gcharts_25](https://user-images.githubusercontent.com/62318730/80368218-8f6e0900-88b6-11ea-92ad-54b56d7fe8c3.png)
-
-### **Data Penjualan Berdasarkan Bulan di Tahun Tertentu**
-
-1. Update file controllers/Visin.php:
-![visin-gcharts_26](https://user-images.githubusercontent.com/62318730/80368364-d0feb400-88b6-11ea-8627-b531f24d5e4e.png)
-   kemudian edit bagian function index
-![visin-gcharts_27 1](https://user-images.githubusercontent.com/62318730/80368820-89c4f300-88b7-11ea-9b72-b5cdaa5dfc22.png)
-
-2. Selanjutnya, update juga file views/visin.php:
-![visin-gcharts_27](https://user-images.githubusercontent.com/62318730/80368625-36eb3b80-88b7-11ea-8649-6c7463dcf78c.png)
-
-3. Maka hasilnya akan seperti dibawah ini
-![visin-gcharts_28](https://user-images.githubusercontent.com/62318730/80368913-a6612b00-88b7-11ea-967b-25c60bf843be.png)
+![visin chart](https://user-images.githubusercontent.com/62318730/88175768-84760b00-cc50-11ea-8a50-44032e38e491.png)
