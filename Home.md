@@ -74,6 +74,9 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 2. Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
 ![visin-gcharts_12](https://user-images.githubusercontent.com/62318730/79868044-876f1e80-8409-11ea-8117-f68b9ade9186.png)
 
+3. Mengedit ini file json yang telah terstruktur dengan data Bencana Alam Jateng 2018
+![UASjson](https://user-images.githubusercontent.com/62318730/88177874-b6d53780-cc53-11ea-85c8-615ebf216009.png)
+
 
 ### **Menentukan Layout Visualisasi**
 
@@ -83,9 +86,6 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 2. Update file visin.php pada folder view
 ![visin-gcharts_14](https://user-images.githubusercontent.com/62318730/79868655-6824c100-840a-11ea-80a1-85ceacadbcfd.png)
-
-3. Mengedit ini file json yang telah terstruktur dengan data Bencana Alam Jateng 2018
-![UASjson](https://user-images.githubusercontent.com/62318730/88177874-b6d53780-cc53-11ea-85c8-615ebf216009.png)
 
 
 ### **Visualisasi**
