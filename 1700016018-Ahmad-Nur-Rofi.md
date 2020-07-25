@@ -1,4 +1,5 @@
 ### **Perancangan Visualisasi Informasi Bencana Alam di Jawa Tengah 2018**
+
 Perancangan infografik berbasis web  ini di buat guna keperluan Ujian Akhir Semester mata kuliah visualisasi informasi. Data yang saya gunakan adalah data lama, tepatnya di tahun 2018. Data ini saya ambil dari web resmi https://data.go.id/ yaitu Data **Bencana Alam di Jawa Tengah tahun 2018**, untuk perancangan ini saya menggukanan basic dari tugas **visin-gcharts**, dengan mengubah bagian file json, controller, dan Views.
 
 ![visin chart](https://user-images.githubusercontent.com/62318730/88175768-84760b00-cc50-11ea-8a50-44032e38e491.png)
